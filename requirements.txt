@@ -1,0 +1,37 @@
+# =========================
+# GROQ + ENVIRONMENT
+# =========================
+groq
+python-dotenv
+
+# =========================
+# RAG / VECTOR DATABASE
+# =========================
+chromadb
+pypdf
+sentence-transformers
+
+# =========================
+# LLM SUPPORT
+# =========================
+transformers
+torch
+accelerate
+
+# =========================
+# EDGE TTS
+# =========================
+edge-tts
+
+# =========================
+# SNAPSHOT GENERATION
+# =========================
+playwright
+Pillow
+
+# =========================
+# AUDIO / NUMERICAL
+# =========================
+numpy==1.26.4
+scipy
+soundfile
